@@ -1,0 +1,50 @@
+ .gitignore                                    |  28 [32m++[m
+ README.md                                     |   0
+ examples/ai_analytics.py                      |  51 [32m++++[m
+ examples/ai_preprocessing.py                  |  58 [32m++++[m
+ examples/ml_inference.py                      | 132 [32m+++++++++[m
+ examples/ml_training.py                       | 100 [32m+++++++[m
+ examples/sdk_demo.py                          | 118 [32m++++++++[m
+ pyproject.toml                                |  31 [32m+++[m
+ src/insight_engine/__init__.py                |  19 [32m++[m
+ src/insight_engine/analysis/__init__.py       |   0
+ src/insight_engine/analysis/base.py           |  18 [32m++[m
+ src/insight_engine/analysis/executor.py       | 194 [32m++++++++++++++[m
+ src/insight_engine/analysis/ollama_client.py  | 174 [32m++++++++++++[m
+ src/insight_engine/analysis/query_executor.py | 261 [32m++++++++++++++++++[m
+ src/insight_engine/analysis/query_planner.py  | 153 [32m+++++++++++[m
+ src/insight_engine/analysis/query_schemas.py  |  80 [32m++++++[m
+ src/insight_engine/analysis/schemas.py        |  37 [32m+++[m
+ src/insight_engine/config.py                  |  12 [32m+[m
+ src/insight_engine/data/__init__.py           |   0
+ src/insight_engine/data/context.py            |  74 [32m+++++[m
+ src/insight_engine/data/diagnostics.py        | 132 [32m+++++++++[m
+ src/insight_engine/data/loader.py             |  25 [32m++[m
+ src/insight_engine/data/preprocessing.py      | 108 [32m++++++++[m
+ src/insight_engine/engine.py                  | 297 [32m++++++++++++++++++++[m
+ src/insight_engine/guardrails/__init__.py     |   0
+ src/insight_engine/guardrails/base.py         |  20 [32m++[m
+ src/insight_engine/guardrails/policy.py       |  53 [32m++++[m
+ src/insight_engine/guardrails/validator.py    | 162 [32m+++++++++++[m
+ src/insight_engine/ml/base.py                 |  47 [32m++++[m
+ src/insight_engine/ml/evaluation.py           | 111 [32m++++++++[m
+ src/insight_engine/ml/inference.py            | 217 [32m+++++++++++++++[m
+ src/insight_engine/ml/pipeline.py             | 190 [32m+++++++++++++[m
+ src/insight_engine/ml/registry.py             | 372 [32m++++++++++++++++++++++++++[m
+ src/insight_engine/ml/training.py             | 246 [32m+++++++++++++++++[m
+ src/insight_engine/session.py                 |  26 [32m++[m
+ src/sample.csv                                |  14 [32m+[m
+ tests/diagnostics_test.py                     |  15 [32m++[m
+ tests/executor_test.py                        | 136 [32m++++++++++[m
+ tests/guardrails_test.py                      | 107 [32m++++++++[m
+ tests/loader_test.py                          |  14 [32m+[m
+ tests/ml_inference_test.py                    | 177 [32m++++++++++++[m
+ tests/ml_pipeline_test.py                     | 107 [32m++++++++[m
+ tests/ml_registry_test.py                     | 175 [32m++++++++++++[m
+ tests/ml_training_test.py                     | 146 [32m++++++++++[m
+ tests/ollama_test.py                          |  55 [32m++++[m
+ tests/preprocessing_test.py                   |  41 [32m+++[m
+ tests/query_executor_test.py                  | 107 [32m++++++++[m
+ tests/sdk_test.py                             | 183 [32m+++++++++++++[m
+ tests/test_session.py                         | 111 [32m++++++++[m
+ 49 files changed, 4934 insertions(+)

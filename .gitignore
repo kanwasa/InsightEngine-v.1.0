@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Testing and development
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build artifacts
+build/
+dist/
+
+# Model artifacts
+models/
+*.joblib
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
