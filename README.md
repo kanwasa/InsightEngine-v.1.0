@@ -13,13 +13,27 @@ InsightEngine is a modular Python SDK that combines conventional data processing
 
 The SDK-first architecture separates backend functionality from presentation layers, allowing independent CLI and graphical interfaces to consume the same core functionality.
 
+## Try the offline demo
+
+From the root of this branch, with Python 3.10 or newer:
+
+```bash
+python -m pip install -e .
+python examples/offline_demo.py
+python examples/offline_demo.py --apply
+```
+
+The first run diagnoses a synthetic orders CSV, groups revenue by region, and previews duplicate removal and median imputation. It then shows that the SDK blocks the changes without approval. The second run explicitly approves the plan for that in-memory session and reruns the query. The raw data stays unchanged.
+
+The demo runs through the SDK's actual query and validation components using fixed inputs; it does not demonstrate natural-language planning. Installing the SDK requires its Python dependencies, but running the demo needs no Ollama server, model download, API key, or external data.
+
 ## Project status
 
 This is an experimental portfolio MVP, not a production-ready platform.
 
 | Branch | Purpose | Status |
 |---|---|---|
-| [main](https://github.com/Kanwasa/insight-engine/tree/main) | Core Python SDK | MVP implemented |
+| [main](https://github.com/kanwasa/InsightEngine-v.1.0/tree/main) | Core Python SDK | MVP implemented |
 | `interface/cli` | Interactive terminal extension | In development |
 | `interface/gui` | Streamlit graphical extension | Planned |
 
@@ -126,8 +140,8 @@ The local `models/` directory is created when required and is excluded from vers
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Kanwasa/insight-engine.git
-cd insight-engine
+git clone https://github.com/kanwasa/InsightEngine-v.1.0.git
+cd InsightEngine-v.1.0
 ```
 
 ### 2. Create a virtual environment
